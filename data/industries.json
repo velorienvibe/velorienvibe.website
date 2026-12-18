@@ -1,0 +1,170 @@
+[
+  {
+    "id": "gym",
+    "name": "Gyms & fitness centres",
+    "category": "Local services",
+    "intro": "Make it easier for prospective members to see your facilities, understand membership options and book a visit.",
+    "features": "Membership and training enquiries;Trainer and facility profiles;Class schedules and membership plans",
+    "why": "A well-organised fitness website helps visitors compare programmes, find opening hours and decide whether to visit."
+  },
+  {
+    "id": "restaurant",
+    "name": "Restaurants & cafés",
+    "category": "Hospitality",
+    "intro": "Let hungry customers discover your menu, atmosphere and location before they arrive.",
+    "features": "Digital menus and food photography;Table reservations or WhatsApp enquiries;Opening hours, directions and delivery links",
+    "why": "An up-to-date website makes your menu accessible without relying on social media posts and helps people find your restaurant through search."
+  },
+  {
+    "id": "catering",
+    "name": "Catering services",
+    "category": "Hospitality",
+    "intro": "Show the quality of your food and make event enquiries simpler.",
+    "features": "Menus and event packages;Food and event galleries;Guest count and quote enquiry form",
+    "why": "A website helps families and businesses understand what you cater for and contact you with the right event details."
+  },
+  {
+    "id": "events",
+    "name": "Event management & decorators",
+    "category": "Local services",
+    "intro": "Present your creative vision and give clients a clear way to request an event proposal.",
+    "features": "Event galleries;Decoration and planning services;Date and venue enquiry form",
+    "why": "People can explore your style and understand your services before making a booking enquiry."
+  },
+  {
+    "id": "venue",
+    "name": "Convention & wedding halls",
+    "category": "Hospitality",
+    "intro": "Help couples and event planners picture their event at your venue.",
+    "features": "Venue photography and capacity;Facilities and location information;Date availability enquiries",
+    "why": "A dedicated venue website makes it easier to compare spaces, facilities and location before scheduling a tour."
+  },
+  {
+    "id": "interior",
+    "name": "Interior designers",
+    "category": "Professional services",
+    "intro": "Turn your design portfolio into a more convincing first conversation.",
+    "features": "Project galleries and design styles;Services and design process;Consultation enquiries",
+    "why": "A visual portfolio communicates your aesthetic and helps prospective clients understand what working with you could look like."
+  },
+  {
+    "id": "real-estate",
+    "name": "Real estate",
+    "category": "Professional services",
+    "intro": "Organise properties so buyers and tenants can find relevant information quickly.",
+    "features": "Property listings and filters;Location and amenity details;Site visit and lead enquiries",
+    "why": "Your own site can give prospective buyers a more complete view of properties and reduce repetitive enquiries."
+  },
+  {
+    "id": "hotel",
+    "name": "Hotels & resorts",
+    "category": "Hospitality",
+    "intro": "Give guests a direct place to explore rooms, amenities and experiences.",
+    "features": "Room and resort galleries;Amenities and local attractions;Booking or enquiry integrations",
+    "why": "A website can help travellers evaluate accommodation and reach your team directly, alongside third-party booking channels."
+  },
+  {
+    "id": "healthcare",
+    "name": "Clinics & healthcare",
+    "category": "Local services",
+    "intro": "Make essential practice information easy to access for patients.",
+    "features": "Service and practitioner profiles;Opening hours and directions;Appointment request links",
+    "why": "A clear clinic website can help people understand available services and find the right contact. Any patient data collection requires appropriate privacy safeguards."
+  },
+  {
+    "id": "education",
+    "name": "Schools & colleges",
+    "category": "Education",
+    "intro": "Explain programmes, facilities and admissions in one reliable place.",
+    "features": "Course and department pages;Admission information;Announcements and contact details",
+    "why": "Families and students can find official information more easily and navigate admissions requirements."
+  },
+  {
+    "id": "coaching",
+    "name": "Coaching institutes",
+    "category": "Education",
+    "intro": "Help students and parents compare courses and request information.",
+    "features": "Course and batch schedules;Faculty and learning information;Admission enquiry forms",
+    "why": "A dedicated site supports discovery and helps answer common course questions before a call."
+  },
+  {
+    "id": "salon",
+    "name": "Salons & spas",
+    "category": "Local services",
+    "intro": "Present your treatments, style and availability with clarity.",
+    "features": "Service menus and indicative pricing;Before-and-after galleries with permission;Appointment enquiries",
+    "why": "A polished site helps potential customers decide which treatments suit them and contact your salon."
+  },
+  {
+    "id": "photography",
+    "name": "Wedding photographers",
+    "category": "Professional services",
+    "intro": "Create a gallery-led experience that reflects your style.",
+    "features": "Curated wedding photography;Packages or service information;Event availability enquiries",
+    "why": "An owned portfolio gives prospective couples a focused place to review your work and request a quote."
+  },
+  {
+    "id": "retail",
+    "name": "Retail stores",
+    "category": "Retail & commerce",
+    "intro": "Make your product range and store details easier to discover.",
+    "features": "Product showcases;Store location and opening hours;Enquiries or online shopping",
+    "why": "A website helps shoppers explore what you offer before visiting, and can evolve into an online store."
+  },
+  {
+    "id": "fashion",
+    "name": "Fashion & clothing brands",
+    "category": "Retail & commerce",
+    "intro": "Present collections with a digital experience that reflects your brand.",
+    "features": "Collection and product pages;Size and product details;E-commerce and checkout integrations",
+    "why": "An independent site gives your brand control over presentation and, with an appropriate setup, a direct sales channel."
+  },
+  {
+    "id": "jewellery",
+    "name": "Jewellery businesses",
+    "category": "Retail & commerce",
+    "intro": "Showcase craftsmanship and collections with an elegant digital catalogue.",
+    "features": "Collection galleries;Product information and enquiries;Optional e-commerce features",
+    "why": "A website allows customers to explore your range in detail and connect with your store."
+  },
+  {
+    "id": "manufacturing",
+    "name": "Manufacturers",
+    "category": "Professional services",
+    "intro": "Help distributors and buyers understand your capabilities.",
+    "features": "Product catalogues and specifications;Company and production information;B2B quote enquiries",
+    "why": "A structured site helps business buyers evaluate your products and contact the right person."
+  },
+  {
+    "id": "construction",
+    "name": "Construction companies",
+    "category": "Professional services",
+    "intro": "Present your capabilities and completed work to prospective clients.",
+    "features": "Project portfolio;Construction and contracting services;Consultation or quote requests",
+    "why": "A clear site helps customers understand the types of projects you undertake and your approach to delivery."
+  },
+  {
+    "id": "professional",
+    "name": "Professional services",
+    "category": "Professional services",
+    "intro": "Make your expertise and process clear to people looking for help.",
+    "features": "Service pages and founder profiles;Consultation information;Contact and enquiry forms",
+    "why": "A credible website offers a professional point of reference and lets potential clients take the next step."
+  },
+  {
+    "id": "startup",
+    "name": "Startups & technology",
+    "category": "Professional services",
+    "intro": "Explain your product, business model and value in a focused experience.",
+    "features": "Product or service presentation;Lead and demo forms;Custom integrations and growth-ready architecture",
+    "why": "A purposeful website helps visitors understand your solution and take the appropriate action."
+  },
+  {
+    "id": "other",
+    "name": "Other businesses",
+    "category": "Other",
+    "intro": "Your business does not need to fit into a predefined category.",
+    "features": "Custom discovery and planning;Purpose-built content and features;Flexible scope and integrations",
+    "why": "Tell us what you do. We will discuss your goals and recommend a website that makes sense for your business."
+  }
+]

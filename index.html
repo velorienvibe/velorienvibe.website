@@ -1,877 +1,524 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="theme-color" content="#101010">
-    <meta name="description" content="VelorienVibe creates professional, responsive websites for gyms, restaurants, fashion brands, and growing businesses. Explore our designs and request your website.">
-
-    <title>VelorienVibe | Websites That Move Your Business Forward</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-
-    <script src="script.js" defer></script>
-</head>
-
-<body>
-
-    <!-- Accessibility -->
-    <a href="#main-content" class="skip-link">Skip to content</a>
-
-    <!-- Header -->
-    <header class="site-header" id="top">
-
-        <div class="container header-inner">
-
-            <a href="#top" class="brand" aria-label="VelorienVibe home">
-                <img
-                    src="images/velorienvibe-logo.webp"
-                    alt="VelorienVibe — Build, Design, Grow"
-                    class="brand-logo"
-                    width="1600"
-                    height="1600"
-                 >
-            </a>
-
-            <button
-                class="menu-toggle"
-                id="menu-toggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-                aria-controls="primary-navigation"
-            >
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
-
-                <a href="#services" class="nav-link">Services</a>
-                <a href="#industries" class="nav-link">Industries</a>
-                <a href="demos.html" class="nav-link">Our Work</a>
-                <a href="#packages" class="nav-link">Packages</a>
-                <a href="demos.html" class="nav-link">Demos</a>
-
-                <a href="#contact" class="button button-small button-outline nav-contact">
-                    Let's Talk <span aria-hidden="true">↗</span>
-                </a>
-
-            </nav>
-
-        </div>
-
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090f18" />
+    <title>
+      Web design &amp; development for growing businesses | VelorienVibe
+    </title>
+    <meta
+      name="description"
+      content="VelorienVibe designs custom business websites, e-commerce stores, responsive frontend and backend experiences for businesses and brands."
+    />
+    <link rel="canonical" href="https://www.velorienvibe.com/" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Web design &amp; development for growing businesses | VelorienVibe"
+    />
+    <meta
+      property="og:description"
+      content="VelorienVibe designs custom business websites, e-commerce stores, responsive frontend and backend experiences for businesses and brands."
+    />
+    <meta property="og:url" content="https://www.velorienvibe.com/" />
+    <meta
+      property="og:image"
+      content="https://www.velorienvibe.com/assets/images/social.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/brand/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/main.js"></script>
+    <script defer src="js/letter-motion.js"></script>
+    <script type="module" src="js/motion.js"></script>
+    <script type="module" src="js/hero-rotation.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "VelorienVibe",
+        "url": "https://www.velorienvibe.com",
+        "logo": "https://www.velorienvibe.com/assets/brand/logo.webp",
+        "email": "velorienvibe@gmail.com",
+        "telephone": "+919398159190",
+        "founder": { "@type": "Person", "name": "Kaushik Sriram Kothapalli" }
+      }
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"
+          ><img
+            src="assets/brand/logo.webp"
+            alt=""
+            width="48"
+            height="48"
+          /><span
+            ><strong>VelorienVibe<span class="brand-dot">.</span></strong
+            ><small>Built for What’s Next.</small></span
+          ></a
+        ><button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Open navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a
+          ><a href="services/index.html">Services</a
+          ><a href="our-work/index.html">Our Work</a
+          ><a href="about/index.html">About</a
+          ><a class="button nav-cta" href="start-project/index.html"
+            >Start your project<span class="arrow" aria-hidden="true"
+              >↗</span
+            ></a
+          >
+        </nav>
+      </div>
     </header>
-
-
-    <main id="main-content">
-
-        <!-- Hero -->
-        <section class="hero section-padding">
-
-            <div class="hero-glow hero-glow-one"></div>
-            <div class="hero-glow hero-glow-two"></div>
-
-            <div class="container hero-grid">
-
-                <div class="hero-content">
-
-                    <div class="eyebrow">
-                        <span class="status-dot"></span>
-                        <span>INDEPENDENT WEB DESIGN STUDIO</span>
-                    </div>
-
-                    <h1>
-                        Your business deserves
-                        <span class="text-gradient">a better</span>
-                        <span class="hero-heading-last">digital presence.</span>
-                    </h1>
-
-                    <p class="hero-description">
-                        We create thoughtfully designed websites that help
-                        businesses present themselves professionally, connect
-                        with customers, and take their next step online.
-                    </p>
-
-                    <div class="hero-actions">
-
-                        <a href="demos.html" class="button button-primary">
-                            Explore Our Work
-                            <span aria-hidden="true">↗</span>
-                        </a>
-
-                        <a href="#packages" class="button button-secondary">
-                            Explore Packages
-                        </a>
-
-                    </div>
-
-                    <div class="hero-proof">
-
-                        <div class="proof-item">
-                            <span class="proof-icon" aria-hidden="true">✳</span>
-                            <span>Designed for your business</span>
-                        </div>
-
-                        <div class="proof-item">
-                            <span class="proof-icon" aria-hidden="true">⌁</span>
-                            <span>Mobile-first experiences</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Visual portfolio preview -->
-                <div class="hero-visual" aria-label="Website design preview">
-
-                    <div class="visual-orbit orbit-one"></div>
-                    <div class="visual-orbit orbit-two"></div>
-
-                    <div class="floating-label label-top">
-                        <span class="label-dot"></span>
-                        Made for your brand
-                    </div>
-
-                    <div class="showcase-window">
-
-                        <div class="showcase-topbar">
-
-                            <div class="window-dots" aria-hidden="true">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-
-                            <div class="window-address">yourbusiness.com</div>
-
-                            <span class="window-menu-icon" aria-hidden="true">☰</span>
-
-                        </div>
-
-                        <div class="showcase-image showcase-gym">
-
-                            <div class="showcase-image-overlay"></div>
-
-                            <div class="showcase-copy">
-
-                                <span class="showcase-category">FITNESS / PERFORMANCE</span>
-
-                                <h2>Built for<br>what's next.</h2>
-
-                                <span class="showcase-cta">
-                                    DISCOVER MORE <span aria-hidden="true">↗</span>
-                                </span>
-
-                            </div>
-
-                            <div class="showcase-index">01 / 03</div>
-
-                        </div>
-
-                        <div class="showcase-bottom">
-
-                            <div>
-                                <span class="mini-label">DESIGN APPROACH</span>
-                                <strong>Purposeful. Distinct. Yours.</strong>
-                            </div>
-
-                            <span class="showcase-arrow" aria-hidden="true">↗</span>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="floating-label label-bottom">
-                        <span class="gold-star" aria-hidden="true">✳</span>
-
-                        <div>
-                            <strong>Every detail matters.</strong>
-                        </div>
-
-                    </div>
-
-                    <span class="visual-decoration decoration-one" aria-hidden="true">V.</span>
-
-                </div>
-
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow enter">
+              <span></span> Independent web design & development studio
+            </p>
+            <h1 class="enter" data-letter-motion>
+              Websites<br />with <em>purpose.</em><br />Built to grow.
+            </h1>
+            <p class="hero-description enter">
+              We design and develop custom digital experiences for local
+              businesses, ambitious brands and online stores. Thoughtful design.
+              Reliable development. A website that works for you.
+            </p>
+            <div class="hero-actions enter">
+              <a class="button" href="services/index.html"
+                >Explore our services<span class="arrow" aria-hidden="true"
+                  >↗</span
+                ></a
+              ><a class="text-link" href="start-project/index.html"
+                >Start a project<span class="arrow" aria-hidden="true"
+                  >↗</span
+                ></a
+              >
             </div>
-
-            <div class="container hero-bottom-line">
-                <span>THOUGHTFUL DESIGN</span>
-                <span class="bottom-line-divider"></span>
-                <span>BUILT AROUND YOUR BUSINESS</span>
-            </div>
-
-        </section>
-
-
-        <!-- Brand introduction -->
-        <section class="intro-section section-padding" id="services">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="section-kicker">01 — WHAT WE DO</div>
-
-                    <div class="section-heading-main">
-
-                        <h2>
-                            More than a website.<br>
-                            <span class="text-muted">A stronger first impression.</span>
-                        </h2>
-
-                        <p>
-                            Your website is often the first place a potential
-                            customer meets your business. We help make that
-                            introduction count through considered design,
-                            clear information, and useful features.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <div class="service-grid">
-
-                    <article class="service-card">
-
-                        <span class="service-number">01</span>
-
-                        <div class="service-icon" aria-hidden="true">✳</div>
-
-                        <h3>Brand-Led Design</h3>
-
-                        <p>
-                            A visual identity and layout that reflect your
-                            business rather than another generic template.
-                        </p>
-
-                        <a href="demos.html" class="text-link">
-                            Explore our work <span aria-hidden="true">↗</span>
-                        </a>
-
-                    </article>
-
-
-                    <article class="service-card">
-
-                        <span class="service-number">02</span>
-
-                        <div class="service-icon service-icon-mobile" aria-hidden="true">▯</div>
-
-                        <h3>Responsive Experiences</h3>
-
-                        <p>
-                            Clear, polished experiences designed to work
-                            across mobile phones, tablets, and desktops.
-                        </p>
-
-                        <a href="demos.html" class="text-link">
-                            See the difference <span aria-hidden="true">↗</span>
-                        </a>
-
-                    </article>
-
-
-                    <article class="service-card">
-
-                        <span class="service-number">03</span>
-
-                        <div class="service-icon" aria-hidden="true">↗</div>
-
-                        <h3>Customer-Focused Features</h3>
-
-                        <p>
-                            Practical ways for customers to explore your
-                            services, contact you, and take the next step.
-                        </p>
-
-                        <a href="#packages" class="text-link">
-                            Explore packages <span aria-hidden="true">↗</span>
-                        </a>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Industries -->
-        <section class="industries-section section-padding" id="industries">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="section-kicker">02 — WHO WE WORK WITH</div>
-
-                    <div class="section-heading-main">
-
-                        <h2>
-                            Different industries.<br>
-                            <span class="text-muted">Different personalities.</span>
-                        </h2>
-
-                        <p>
-                            A fitness studio should not look like a restaurant.
-                            A fashion label should not feel like a gym.
-                            We build each experience around its audience.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <div class="industry-grid">
-
-                    <a href="demos.html" class="industry-card industry-fitness">
-
-                        <div class="industry-card-overlay"></div>
-
-                        <div class="industry-topline">
-                            <span>01 / FITNESS</span>
-                            <span class="industry-arrow" aria-hidden="true">↗</span>
-                        </div>
-
-                        <div class="industry-content">
-                            <span class="industry-small-title">ENERGY / PERFORMANCE</span>
-                            <h3>Fitness & Gyms</h3>
-                            <p>Powerful digital experiences for fitness businesses.</p>
-                            <span class="industry-explore">Explore designs <span aria-hidden="true">→</span></span>
-                        </div>
-
-                    </a>
-
-
-                    <a href="demos.html" class="industry-card industry-restaurant">
-
-                        <div class="industry-card-overlay"></div>
-
-                        <div class="industry-topline">
-                            <span>02 / HOSPITALITY</span>
-                            <span class="industry-arrow" aria-hidden="true">↗</span>
-                        </div>
-
-                        <div class="industry-content">
-                            <span class="industry-small-title">ATMOSPHERE / EXPERIENCE</span>
-                            <h3>Restaurants & Cafés</h3>
-                            <p>Inviting designs that bring your food and atmosphere online.</p>
-                            <span class="industry-explore">Explore designs <span aria-hidden="true">→</span></span>
-                        </div>
-
-                    </a>
-
-
-                    <a href="demos.html" class="industry-card industry-fashion">
-
-                        <div class="industry-card-overlay"></div>
-
-                        <div class="industry-topline">
-                            <span>03 / STYLE</span>
-                            <span class="industry-arrow" aria-hidden="true">↗</span>
-                        </div>
-
-                        <div class="industry-content">
-                            <span class="industry-small-title">IDENTITY / EXPRESSION</span>
-                            <h3>Fashion & Clothing</h3>
-                            <p>Distinctive visual experiences for modern fashion brands.</p>
-                            <span class="industry-explore">Explore designs <span aria-hidden="true">→</span></span>
-                        </div>
-
-                    </a>
-
-                </div>
-
-                <p class="industry-note">
-                    Have a business in another industry? Let's discuss what you need.
-                    <a href="#contact">Talk to us <span aria-hidden="true">↗</span></a>
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- Portfolio concepts removed; live demos are available on demos.html. -->
-
-
-        <!-- Process -->
-        <section class="process-section section-padding" id="process">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="section-kicker">03 — HOW IT WORKS</div>
-
-                    <div class="section-heading-main">
-
-                        <h2>
-                            Clear steps.<br>
-                            <span class="text-muted">No unnecessary confusion.</span>
-                        </h2>
-
-                        <p>
-                            From the first enquiry to the final handover,
-                            you'll know what happens next.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <div class="process-grid">
-
-                    <article class="process-step">
-                        <span class="process-number">01</span>
-                        <span class="process-line"></span>
-                        <h3>Explore</h3>
-                        <p>Discover our services, packages, and website concepts.</p>
-                    </article>
-
-                    <article class="process-step">
-                        <span class="process-number">02</span>
-                        <span class="process-line"></span>
-                        <h3>Tell us your needs</h3>
-                        <p>Submit an enquiry with your business details and goals.</p>
-                    </article>
-
-                    <article class="process-step">
-                        <span class="process-number">03</span>
-                        <span class="process-line"></span>
-                        <h3>Confirm the plan</h3>
-                        <p>We agree on the scope, features, price, and timeline.</p>
-                    </article>
-
-                    <article class="process-step">
-                        <span class="process-number">04</span>
-                        <span class="process-line"></span>
-                        <h3>Build & launch</h3>
-                        <p>After payment confirmation, we create, review, and deliver your website.</p>
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Packages -->
-        <section class="packages-section section-padding" id="packages">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="section-kicker">04 — WEBSITE PACKAGES</div>
-
-                    <div class="section-heading-main">
-
-                        <h2>
-                            The right starting point<br>
-                            <span class="text-muted">for your next step.</span>
-                        </h2>
-
-                        <p>
-                            Start with a clear package. We'll confirm your
-                            exact requirements before any payment is made.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <div class="package-grid">
-
-                    <!-- Premium -->
-                    <article class="package-card package-featured">
-
-                        <div class="package-ribbon">ENHANCED EXPERIENCE</div>
-
-                        <div class="package-top">
-
-                            <span class="package-label">SIGNATURE</span>
-
-                            <h3>Premium Website</h3>
-
-                            <p>
-                                A more distinctive digital experience for
-                                businesses ready to make a stronger impression.
-                            </p>
-
-                            <div class="package-price">
-                                <span class="currency">₹</span>
-                                <span class="price-number">9,999</span>
-                                <span class="price-suffix">/ project</span>
-                            </div>
-
-                            <span class="package-price-note">Starting package price</span>
-
-                        </div>
-
-
-                        <div class="package-divider"></div>
-
-                        <div class="package-features-heading">PREMIUM FEATURES</div>
-
-                        <ul class="feature-list">
-                            <li><span aria-hidden="true">✓</span> More individualized visual direction</li>
-                            <li><span aria-hidden="true">✓</span> Additional agreed website sections</li>
-                            <li><span aria-hidden="true">✓</span> Enhanced interactions and animations</li>
-                            <li><span aria-hidden="true">✓</span> Richer gallery and visual presentation</li>
-                            <li><span aria-hidden="true">✓</span> Testimonials or review section</li>
-                            <li><span aria-hidden="true">✓</span> More detailed content arrangement</li>
-                            <li><span aria-hidden="true">✓</span> 3 revision rounds within agreed scope</li>
-                        </ul>
-
-                        <a
-                            href="#contact"
-                            class="button button-package button-primary"
-                            data-package="Premium Website"
-                        >
-                            Request Premium Website
-                            <span aria-hidden="true">↗</span>
-                        </a>
-
-                    </article>
-
-                </div>
-
-
-                <div class="package-terms">
-
-                    <span class="terms-icon" aria-hidden="true">✳</span>
-
-                    <p>
-                        <strong>A transparent starting point.</strong>
-                        Final scope, features, delivery timeline, and price
-                        will be confirmed before payment. Domain registration
-                        is charged separately. Hosting options and any
-                        recurring costs will be discussed before the project
-                        begins. E-commerce and additional functionality are
-                        not included in these launch packages.
-                    </p>
-
-                </div>
-
-
-                <div class="custom-project">
-
-                    <div>
-                        <span class="custom-kicker">HAVE SOMETHING DIFFERENT IN MIND?</span>
-                        <h3>Let's discuss your project.</h3>
-                        <p>Tell us what your business needs. We'll discuss the possibilities.</p>
-                    </div>
-
-                    <a href="#contact" class="button button-secondary">
-                        Discuss Your Project <span aria-hidden="true">↗</span>
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- Manual QR payment interface removed pending payment-gateway setup. -->
-
-        <!-- Contact -->
-        <section class="contact-section section-padding" id="contact">
-
-            <div class="container contact-grid">
-
-                <div class="contact-content">
-
-                    <div class="section-kicker">05 — START A CONVERSATION</div>
-
-                    <h2>
-                        Your next chapter<br>
-                        <span class="text-gradient">starts here.</span>
-                    </h2>
-
-                    <p>
-                        Tell us a little about your business and what you'd
-                        like to achieve. We'll review your requirements and
-                        get back to you with the next steps.
-                    </p>
-
-                    <div class="contact-points">
-
-                        <div class="contact-point">
-                            <span class="contact-point-icon" aria-hidden="true">01</span>
-                            <div>
-                                <strong>Share your requirements</strong>
-                                <span>Tell us about your business and goals.</span>
-                            </div>
-                        </div>
-
-                        <div class="contact-point">
-                            <span class="contact-point-icon" aria-hidden="true">02</span>
-                            <div>
-                                <strong>Receive a clear proposal</strong>
-                                <span>We confirm scope, pricing, and timeline.</span>
-                            </div>
-                        </div>
-
-                        <div class="contact-point">
-                            <span class="contact-point-icon" aria-hidden="true">03</span>
-                            <div>
-                                <strong>Proceed with confidence</strong>
-                                <span>Payment begins only after agreement.</span>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Front-end form structure; submission integration comes later -->
-                <div class="contact-form-card">
-
-                    <div class="form-heading">
-                        <span class="form-step-label">PROJECT ENQUIRY</span>
-                        <h3>Tell us about your project.</h3>
-                        <p>Start with a few details. We'll take it from there.</p>
-                    </div>
-
-
-                    <form id="enquiry-form">
-
-                        <div class="form-field">
-
-                            <label for="customer-name">Your name</label>
-
-                            <input
-                                type="text"
-                                id="customer-name"
-                                name="name"
-                                placeholder="Enter your name"
-                                autocomplete="name"
-                                required
-                            >
-
-                        </div>
-
-
-                        <div class="form-field">
-
-                            <label for="business-name">Business name</label>
-
-                            <input
-                                type="text"
-                                id="business-name"
-                                name="business"
-                                placeholder="Name of your business"
-                                autocomplete="organization"
-                                required
-                            >
-
-                        </div>
-
-
-                        <div class="form-field">
-
-                            <label for="customer-phone">WhatsApp number</label>
-
-                            <input
-                                type="tel"
-                                id="customer-phone"
-                                name="phone"
-                                placeholder="Enter your contact number"
-                                autocomplete="tel"
-                                inputmode="tel"
-                                required
-                            >
-
-                        </div>
-
-
-                        <div class="form-field">
-
-                            <label for="business-industry">Industry</label>
-
-                            <select id="business-industry" name="industry" required>
-
-                                <option value="" disabled selected>Select your industry</option>
-                                <option value="Fitness / Gym">Fitness / Gym</option>
-                                <option value="Restaurant / Cafe">Restaurant / Café</option>
-                                <option value="Fashion / Clothing">Fashion / Clothing</option>
-                                <option value="Other">Other</option>
-
-                            </select>
-
-                        </div>
-
-
-                        <div class="form-field">
-
-                            <label for="website-package">Preferred package</label>
-
-                            <select id="website-package" name="package" required>
-
-                                <option value="" disabled selected>Choose a package</option>
-                                <option value="Premium Website">Premium Website — ₹9,999</option>
-                                <option value="Need guidance">Not sure — help me choose</option>
-                                <option value="Custom project">Custom project discussion</option>
-
-                            </select>
-
-                        </div>
-
-
-                        <fieldset class="form-field feature-options">
-                            <legend>Features you're interested in <span>(optional)</span></legend>
-                            <label class="feature-option"><input type="checkbox" name="features" value="WhatsApp enquiry button"> <span>WhatsApp enquiry button</span></label>
-                            <label class="feature-option"><input type="checkbox" name="features" value="Call button"> <span>Call button</span></label>
-                            <label class="feature-option"><input type="checkbox" name="features" value="Photo gallery"> <span>Photo gallery</span></label>
-                            <label class="feature-option"><input type="checkbox" name="features" value="Services / pricing section"> <span>Services / pricing section</span></label>
-                            <label class="feature-option"><input type="checkbox" name="features" value="Testimonials / reviews"> <span>Testimonials / reviews</span></label>
-                            <label class="feature-option"><input type="checkbox" name="features" value="Contact / location map"> <span>Contact / location map</span></label>
-                        </fieldset>
-
-
-                        <div class="form-field">
-
-                            <label for="project-details">What do you need? <span>(optional)</span></label>
-
-                            <textarea
-                                id="project-details"
-                                name="details"
-                                rows="3"
-                                placeholder="Briefly describe your website or goals..."
-                            ></textarea>
-
-                        </div>
-
-
-                        <button type="submit" class="button button-primary form-submit">
-                            Submit Enquiry <span aria-hidden="true">↗</span>
-                        </button>
-
-                        <p class="form-privacy-note">
-                            No payment is required to submit an enquiry.
-                            We'll confirm the project details with you first.
-                        </p>
-
-                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-
-                    </form>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Final CTA -->
-        <section class="final-cta">
-
-            <div class="container final-cta-inner">
-
-                <div>
-                    <span class="section-kicker">YOUR BUSINESS. YOUR NEXT STEP.</span>
-                    <h2>Let's make your online presence count.</h2>
-                </div>
-
-                <a href="#contact" class="button button-primary">
-                    Start Your Enquiry <span aria-hidden="true">↗</span>
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="site-footer">
-
-        <div class="container">
-
-            <div class="footer-main">
-
-                <div class="footer-brand-column">
-
-                    <a href="#top" class="brand footer-brand" aria-label="VelorienVibe home">
-                        <span class="brand-name">Velorien<span>Vibe</span></span>
-                        <span class="brand-caption">DIGITAL EXPERIENCES</span>
-                    </a>
-
-                    <p>
-                        Thoughtful websites for businesses ready
-                        to take their next step online.
-                    </p>
-
-                </div>
-
-
-                <div class="footer-column">
-                    <h3>Explore</h3>
-                    <a href="#services">Services</a>
-                    <a href="#industries">Industries</a>
-                    <a href="demos.html">Our Work</a>
-                    <a href="#packages">Packages</a>
-                </div>
-
-
-                <div class="footer-column">
-                    <h3>Get Started</h3>
-                    <a href="#contact">Project Enquiry</a>
-                    <a href="#process">Our Process</a>
-                    <a href="#packages">Pricing</a>
-                </div>
-
-
-                <div class="footer-column">
-                    <h3>Let's Connect</h3>
-                    <a href="#contact">Contact Us <span aria-hidden="true">↗</span></a>
-                    <a href="terms.html">Terms &amp; Conditions</a>
-                    <a href="refund-policy.html">Cancellation &amp; Refund Policy</a>
-                    <a href="privacy-policy.html">Privacy Policy</a>
-                    <span class="footer-location">India · Working online</span>
-                </div>
-
-            </div>
-
-
-            <div class="footer-bottom">
-
-                <span>© <span id="current-year">2026</span> VelorienVibe. All rights reserved.</span>
-
-                <a href="#top" class="back-to-top">
-                    Back to top <span aria-hidden="true">↑</span>
-                </a>
-
-            </div>
-
+          </div>
+          <div class="hero-art" id="hero-art">
+            <img
+              class="hero-img"
+              src="assets/images/hero.webp"
+              alt="Abstract sculptural champagne-metal ribbon on a dark background"
+              width="1440"
+              height="960"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <div class="hero-orbit" aria-hidden="true"></div>
+            <canvas id="hero-ribbon" aria-hidden="true"></canvas>
+          </div>
         </div>
-
+        <div class="wrap hero-foot">
+          <span>Custom design</span><span>Frontend & backend</span
+          ><span>E-commerce</span
+          ><a href="#intro" class="scroll-cue">Scroll to explore ↓</a>
+        </div>
+      </section>
+      <section class="intro light-section" id="intro">
+        <div class="wrap intro-grid reveal">
+          <div>
+            <p class="eyebrow"><span></span> VelorienVibe</p>
+            <h2 data-letter-motion>More than<br />a digital <em>presence.</em></h2>
+          </div>
+          <div class="intro-copy">
+            <p class="large-copy">
+              Your website is often the first conversation someone has with your
+              business.
+            </p>
+            <p>
+              VelorienVibe is a web design and development agency built around
+              one idea: businesses deserve a website that reflects who they are.
+              From a local gym or restaurant to a growing brand and an online
+              store, we plan, design and develop experiences around your goals,
+              needs and budget.
+            </p>
+            <p>
+              We bring frontend design, backend functionality and carefully
+              considered interactions together. Every project begins with
+              understanding your business, not picking a generic template.
+            </p>
+            <a class="text-link" href="about/index.html"
+              >Discover our approach<span class="arrow" aria-hidden="true"
+                >↗</span
+              ></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section services-preview">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow"><span></span> What we do</p>
+              <h2 data-letter-motion>Built around<br /><em>your business.</em></h2>
+            </div>
+            <p>
+              From a professional business website to custom interactive
+              experiences and e-commerce, we match the solution to your goals.
+            </p>
+          </div>
+          <div class="cap-grid reveal">
+            <article class="cap-card">
+              <div class="cap-visual design-visual" aria-hidden="true">
+                <div class="window-mock">
+                  <div class="window-bar"><i></i><i></i><i></i></div>
+                  <div class="mock-layout">
+                    <b></b><span></span><span></span><i></i>
+                  </div>
+                </div>
+              </div>
+              <h3>Design & development</h3>
+              <p>
+                Custom interfaces, responsive layouts and the functionality
+                behind them.
+              </p>
+              <a class="text-link" href="services/index.html#capabilities"
+                >Explore development
+                <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </article>
+            <article class="cap-card">
+              <div class="cap-visual commerce-visual" aria-hidden="true">
+                <img
+                  class="commerce-pic"
+                  src="assets/images/ecommerce.webp"
+                  alt=""
+                  width="1200"
+                  height="751"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3>E-commerce</h3>
+              <p>
+                Online shopping experiences designed around your products and
+                customers.
+              </p>
+              <a class="text-link" href="services/index.html#ecommerce"
+                >Explore e-commerce
+                <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </article>
+            <article class="cap-card motion-card">
+              <div class="cap-visual motion-visual">
+                <img
+                  src="assets/images/hero.webp"
+                  alt="Abstract metallic motion concept"
+                  width="1440"
+                  height="960"
+                  loading="lazy"
+                /><canvas
+                  id="motion-canvas"
+                  aria-label="Interactive rotating 3D ribbon illustration"
+                ></canvas
+                ><span class="motion-hint">Move to explore</span>
+              </div>
+              <h3>Motion & 3D</h3>
+              <p>
+                Interactive moments that communicate an idea, without
+                overwhelming the experience.
+              </p>
+              <a class="text-link" href="services/index.html#3d"
+                >Explore experiences
+                <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section industries-preview light-section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow"><span></span> Who we serve</p>
+              <h2>Different industries.<br />Different <em>ambitions.</em></h2>
+            </div>
+            <p>
+              A website should respond to the way your customers actually
+              discover, compare and choose your business.
+            </p>
+          </div>
+          <div class="industry-feature-grid reveal">
+            <a class="feature-tile" href="services/index.html#gym"
+              ><img
+                class=""
+                src="assets/images/industries/gym.webp"
+                alt="Gyms &amp; fitness centres"
+                width="380"
+                height="337"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <h3>Gyms & fitness centres</h3>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </div></a
+            ><a class="feature-tile" href="services/index.html#events"
+              ><img
+                class=""
+                src="assets/images/industries/events.webp"
+                alt="Event management &amp; decorators"
+                width="380"
+                height="337"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <h3>Event management & decorators</h3>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </div></a
+            ><a class="feature-tile" href="services/index.html#interior"
+              ><img
+                class=""
+                src="assets/images/industries/interior.webp"
+                alt="Interior designers"
+                width="380"
+                height="338"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <h3>Interior designers</h3>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </div></a
+            ><a class="feature-tile" href="services/index.html#fashion"
+              ><img
+                class=""
+                src="assets/images/industries/fashion.webp"
+                alt="Fashion &amp; clothing brands"
+                width="439"
+                height="440"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <h3>Fashion & clothing brands</h3>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </div></a
+            >
+          </div>
+          <div class="section-action">
+            <a class="button dark-button" href="services/index.html"
+              >Explore all industries<span class="arrow" aria-hidden="true"
+                >↗</span
+              ></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section process">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow"><span></span> The way we work</p>
+              <h2>From ideas<br />to <em>launch.</em></h2>
+            </div>
+            <p>
+              Every project follows a clear path, with scope, feedback and
+              review at the right moments.
+            </p>
+          </div>
+          <ol class="process-list reveal">
+            <li>
+              <span class="process-number">01</span>
+              <h3>Discover</h3>
+              <p>
+                We understand your business, audience, requirements and goals.
+              </p>
+            </li>
+            <li>
+              <span class="process-number">02</span>
+              <h3>Plan & design</h3>
+              <p>We agree on scope, budget and direction before building.</p>
+            </li>
+            <li>
+              <span class="process-number">03</span>
+              <h3>Develop & review</h3>
+              <p>
+                We build the website, test it and review the agreed
+                deliverables.
+              </p>
+            </li>
+            <li>
+              <span class="process-number">04</span>
+              <h3>Launch & handover</h3>
+              <p>
+                Once approved and payment is complete, we prepare the agreed
+                launch and handover.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="statement light-section">
+        <div class="wrap reveal">
+          <p class="eyebrow"><span></span> Our philosophy</p>
+          <h2 data-word-reveal>
+            Good design gets attention. Thoughtful development makes it useful.
+          </h2>
+        </div>
+      </section>
+      <section class="section faq-section">
+        <div class="wrap faq-layout">
+          <div class="reveal">
+            <p class="eyebrow"><span></span> Common questions</p>
+            <h2>Before we<br /><em>get started.</em></h2>
+            <p>
+              Have a different question?
+              <a href="contact/index.html" class="text-link"
+                >Reach out <span class="arrow" aria-hidden="true">↗</span></a
+              >
+            </p>
+          </div>
+          <div class="faq-list reveal">
+            <details>
+              <summary>
+                How much does a website cost?<span aria-hidden="true">+</span>
+              </summary>
+              <p>
+                The quote depends on design, pages, functionality and
+                integrations. You can share an optional budget in the project
+                form. We confirm the final price before work starts.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Do you build online stores?<span aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Yes. We can discuss product catalogues, checkout, payment
+                integrations, inventory and order workflows based on your
+                requirements.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Can you redesign my existing website?<span aria-hidden="true"
+                  >+</span
+                >
+              </summary>
+              <p>
+                Yes. Share the existing website and what you would like to
+                improve. We will discuss the scope and what can be retained.
+              </p>
+            </details>
+            <details>
+              <summary>
+                How long does development take?<span aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Timing depends on the scope, content readiness and feedback. We
+                agree on an achievable delivery timeline before accepting
+                payment.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Will the website work on mobile?<span aria-hidden="true"
+                  >+</span
+                >
+              </summary>
+              <p>
+                Responsive design and mobile usability are part of our
+                development approach.
+              </p>
+            </details>
+            <details>
+              <summary>
+                What happens after launch?<span aria-hidden="true">+</span>
+              </summary>
+              <p>
+                We hand over the agreed deliverables. Further updates,
+                maintenance and third-party costs are discussed separately in
+                the project agreement.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="cta-section">
+        <div class="wrap cta-inner reveal">
+          <div>
+            <p class="eyebrow"><span></span> Your next step</p>
+            <h2 data-letter-motion>Let’s build what’s next.</h2>
+            <p>
+              Tell us about your business and the website you have in mind.
+              We’ll start with a conversation.
+            </p>
+          </div>
+          <a class="button" href="start-project/index.html"
+            >Start your project<span class="arrow" aria-hidden="true"
+              >↗</span
+            ></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"
+            ><img
+              src="assets/brand/logo.webp"
+              alt=""
+              width="48"
+              height="48"
+            /><span
+              ><strong>VelorienVibe<span class="brand-dot">.</span></strong
+              ><small>Built for What’s Next.</small></span
+            ></a
+          >
+          <p>Custom websites for businesses ready to move forward.</p>
+          <a class="text-link" href="mailto:velorienvibe@gmail.com"
+            >velorienvibe@gmail.com
+            <span class="arrow" aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <a href="index.html">Home</a><a href="services/index.html">Services</a
+          ><a href="our-work/index.html">Our Work</a
+          ><a href="about/index.html">About</a>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <a href="start-project/index.html">Start your project</a
+          ><a href="contact/index.html">Contact & support</a
+          ><a
+            href="https://wa.me/919398159190"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp <span class="arrow" aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div>
+          <h2>Policies</h2>
+          <a href="terms/index.html">Terms & Conditions</a
+          ><a href="privacy/index.html">Privacy Policy</a
+          ><a href="refund-policy/index.html">Cancellation & refunds</a>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <small
+          >© <span data-year>2026</span> VelorienVibe. All rights
+          reserved.</small
+        ><a href="#top" class="back-top">Back to top ↑</a>
+      </div>
     </footer>
-
-</body>
+  </body>
 </html>
-
