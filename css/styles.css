@@ -2368,26 +2368,6 @@ html:not(.js-enabled) .filter-bar {
   background: #635a4e;
 }
 .mock-layout { height: calc(100% - 25px); padding: 10px; }
-#hero-ribbon {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  display: block;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity .75s var(--ease);
-}
-.hero-art.is-3d-ready .hero-img { opacity: 0; }
-.hero-art.is-3d-ready #hero-ribbon { opacity: 1; }
-.hero-img { transition: opacity .75s var(--ease); }
-@media(prefers-reduced-motion:reduce){
-  #hero-ribbon,.hero-img { transition: none; }
-}
-/* Hide the old image completely after WebGL is ready (its entrance animation
-   otherwise controls opacity and can show both sculptures at once). */
-.hero-art.is-3d-ready .hero-img { animation: none; opacity: 0; visibility: hidden; }
 /* V1.2 — Midnight Champagne × Emerald Noir.
    Colour-only refinements: the original typography, sizing and responsive
    layout rules above remain intact. Navy and forest teal are blended within
@@ -2454,8 +2434,8 @@ body {
 .light-section .eyebrow, .light-section .text-link { color: var(--sage); }
 .light-section .eyebrow span { background: var(--sage); }
 .light-section :focus-visible { outline-color: var(--gold-light); }
-.light-section .dark-button { background: var(--sage); color: #0b2019; border-color: var(--sage); }
-.light-section .dark-button:hover { background: #c5e0cf; border-color: #c5e0cf; }
+.light-section .dark-button { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+.light-section .dark-button:hover { background: var(--gold-light); border-color: var(--gold-light); }
 .secondary-button { border-color: #60777a; }
 .secondary-button:hover { background: #233b3b; }
 .cap-card, .contact-card {
@@ -2484,7 +2464,7 @@ body {
 .capability-grid article .text-link { color: var(--sage); }
 .filter-button { color: var(--white); border-color: #6a8783; }
 .filter-button:hover, .filter-button[aria-pressed="true"] {
-  background: var(--sage); color: #102421; border-color: var(--sage);
+  background: var(--gold); color: var(--bg); border-color: var(--gold);
 }
 .search-label input {
   color: var(--white); background: #102521; border-color: #6a8783;
@@ -2496,11 +2476,11 @@ body {
 }
 .industry-image { background: #17272b; }
 .industry-card summary { color: var(--gold); }
-.industry-detail .text-link { color: var(--sage); }
+.industry-detail .text-link { color: var(--gold); }
 .work-art, .founder-art { background: radial-gradient(ellipse at 68% 40%, #223d39, #0e1826 70%); }
 .work-art img {
-  mix-blend-mode: screen;
-  mask-image: radial-gradient(ellipse 76% 70% at center, #000 57%, transparent 100%);
+  mix-blend-mode: normal;
+  mask-image: none;
 }
 .value-grid article { border-color: #597773; }
 .project-panel { background: linear-gradient(150deg, #1a293b, #17292a); }
@@ -2564,11 +2544,71 @@ body {
   .letter-overlay { display: none !important; }
 }
 
-/* Blend the still-art fallback into the same coloured hero field. The live
-   canvas keeps its existing stacking order. */
-.hero-art { isolation: auto; transform: none; }
+/* V1.4 — one transparent, pre-rendered 3D loop. No alternate model/canvas
+   is revealed after page load. Every pose shares the same camera and scale. */
+.hero-art { isolation: isolate; transform: none; }
 .hero-art::before, .hero-art::after, .hero-orbit { z-index: 0; }
-.hero-img {
-  mix-blend-mode: screen;
-  mask-image: radial-gradient(ellipse closest-side at center, #000 73%, transparent 100%);
+.hero-ribbon-media {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.hero-ribbon-media .hero-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: normal;
+  mask-image: none;
+  animation: none;
+  opacity: 1;
+  transition: none;
+}
+/* V1.4 — matching champagne actions and unwashed portfolio artwork. */
+.industries-preview .dark-button,
+.industry-catalog .dark-button,
+.industry-catalog .filter-button[aria-pressed="true"] {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--bg);
+}
+.industries-preview .dark-button:hover,
+.industry-catalog .dark-button:hover,
+.industry-catalog .filter-button:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  color: var(--bg);
+}
+.industry-catalog .industry-detail .text-link { color: var(--gold); }
+.industry-catalog .industry-detail .text-link:hover { color: var(--gold-light); }
+.work-art { background: #08080a; }
+.work-art img {
+  mix-blend-mode: normal;
+  mask-image: none;
+  filter: none;
+  opacity: 1;
+}
+
+/* The poster and video use the same fixed frame. Native media does not
+   reflow the hero or require a WebGL initialization on slow devices. */
+.hero-ribbon-media .hero-ribbon-video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  pointer-events: none;
+}
+.hero-ribbon-media.is-playing .hero-ribbon-video { opacity: 1; }
+.hero-ribbon-media.is-playing .hero-img { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-ribbon-media .hero-ribbon-video { display: none !important; }
+  .hero-ribbon-media.is-playing .hero-img { visibility: visible; }
 }

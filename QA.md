@@ -51,3 +51,14 @@
 - Actual software-WebGL Chromium tests at 1440px desktop and 390px mobile-sized viewport: three successive canvas captures differed, the visible play/pause control was absent, no document-level overflow or JS exceptions occurred, and enabling reduced motion restored the original fallback artwork.
 - No other page markup, form JavaScript, assets, or individual-letter motion logic changed from the V1.2 review build. CSS changes were limited to removing the obsolete hero control styles.
 - Real-device GPU performance and the client's visual approval of the reconstructed shape remain to be checked.
+
+
+## V1.4 verification (19 December 2026)
+
+- Compared source versions V1.1 and V1.3 and inspected the user's two screen recordings. Verified that V1.1's luxury reference frame was the original still artwork, not an available complete 3D model.
+- Reconstructed front/side geometry, reviewed six orientation previews and rendered 456 frames. All frame alpha bounds fit inside the fixed 720 × 480 crop, with safe margin. The matched first-frame still and first animated pose use the same model, texture reference and camera. Both resolutions' VP9 clips have 19.000s duration and alpha; WebP animations contain 456 frames and loop infinitely. No duplicate frame at the wrap point.
+- The original artwork is byte-for-byte identical to V1.1. The Our Work screen blend and mask were removed. The gold selectors target the industry CTA, category buttons and expanded industry links. Home's Explore all industries link resolves to the correct section.
+- All 14 HTML files and 369 local resource/fragment references passed static validation, including assets, CSS font paths and duplicate-ID checks. All images verified. All first-party JavaScript files passed Node syntax checks. All 21 industry cards remain present. The form, services filter, and heading letter-motion JavaScript match V1.3 byte for byte.
+- Mock browser-API tests passed for desktop/mobile asset selection, reduced motion, viewport/visibility suspension, resume, non-Chromium animated-WebP fallback, rejection of autoplay, and video/image errors. These are code-logic tests, not a substitute for a real browser session.
+- Verified optional source regenerates identical RGBA pixels for frame zero. No real enquiry sent. No site deployment or live configuration changes made.
+- Limitations: this workspace's local Chromium executable was unavailable and its remote browser could not access the local preview. No new end-to-end browser, Lighthouse, or physical phone tests were completed. Review the new animation and poster transition in Windows Edge/Chrome and Samsung S23 FE before replacing the live files. Prior V1.3 browser checks above refer to that earlier release, not a fresh V1.4 browser run. As before, the original reference is a 2D image: reconstructed angles cannot be identical to a nonexistent original 3D asset.

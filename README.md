@@ -1,6 +1,6 @@
-# VelorienVibe — complete redesign · V1.3 review release
+# VelorienVibe — complete redesign · V1.4 corrected review release
 
-A complete original static, multi-page website for VelorienVibe, built with HTML, CSS and JavaScript. This is the fourth review build, not a published update to your live domain.
+A complete original static, multi-page website for VelorienVibe, built with HTML, CSS and JavaScript. This is the fifth review build, not a published update to your live domain.
 
 ## Run in VS Code (Windows)
 
@@ -36,7 +36,7 @@ Open http://localhost:8000/ from the project root.
 - Existing circular logo retained, with a smaller optimised version and PNG favicon.
 - "Built for What’s Next." tagline; custom sculptural hero visual.
 - Original generated industry illustrations are illustrative, not pictures of actual VelorienVibe clients or premises.
-- Original responsive CSS, selective scroll reveals, a real locally rendered 360° gold-and-charcoal WebGL hero ribbon with automatic looping and subtle mouse influence, plus the existing rotating mathematical Canvas study in the Motion & 3D card. The hero pauses when offscreen or the tab is hidden; it retains the original generated image for reduced-motion or unavailable WebGL. Three.js is bundled locally; no CDN or build process is required.
+- Original responsive CSS, selective scroll reveals, a locally pre-rendered 360° gold-and-charcoal 3D ribbon with automatic looping and matching poster, plus the existing rotating mathematical Canvas study in the Motion & 3D card. The hero uses a 19-second, 24fps transparent video on compatible Chromium browsers, with animated WebP elsewhere and a matching still for reduced motion. There is no runtime WebGL dependency, CDN or build process.
 - No fabricated testimonials, project metrics, founder photograph, qualifications or team member profiles.
 - No public payment QR and no on-site payment processing. Payment is discussed after scope is agreed.
 - Exact requested budget amounts included along with non-overlapping ranges, an empty optional choice and "Let’s discuss on a call." Budget and deadline preferences are not quotes or guarantees.
@@ -63,6 +63,21 @@ Open http://localhost:8000/ from the project root.
 - Removed the visible Play/Pause control and its related styles and event handlers. The rigid object now automatically repeats a complete 360° Y-axis revolution (nominally about 19 seconds) while visible.
 - Retained the previous navy/emerald/champagne palette, original static illustration, responsive layout, pointer letter motion and all other pages/functions. Rotation still respects the operating system's reduced-motion preference and suspends offscreen or in a hidden tab.
 - As requested, there is no dedicated on-page pause control, which is an accessibility trade-off for an automatically looping animation. The reduced-motion setting remains supported.
+
+## V1.4 corrections — 19 December 2026
+
+- Reconstructed the wide V1.1 front-facing ribbon silhouette from the original artwork's paired edges and projected its original brushed-metal texture onto the front view. Other viewing angles necessarily use reconstructed depth and studio lighting; no original full 3D asset was available.
+- Replaced the WebGL startup handoff with locally rendered, transparent, continuously looping media: 456 unique poses at 24fps for a 19-second 360° turn. No Play/Pause UI. The 720 × 480 desktop and 480 × 320 mobile videos use the identical first-frame still as the loading image. Animated WebP is the fallback for browsers without the preferred alpha-video path; no old sculpture flashes when the new animation starts. Reduced motion or no JavaScript keeps the matched still visible. The 3D ribbon is pre-rendered, not pointer-controlled; the heading letter interaction is unchanged.
+- WebM loads only when near the viewport. Playback is suspended when the page is hidden or the ribbon leaves the viewing area. The separate mobile media uses a smaller image and smaller video payload. The original motion-study Canvas elsewhere is unchanged.
+- Home's “Explore all industries” CTA uses the existing champagne gold and navigates directly to the Services industry catalog. Industry filter/hover/active/reset and expanded inquiry links use matching gold.
+- Our Work uses the original 1440 × 960 image without the previous screen-blend wash or feathered mask. No fabricated portfolio content was introduced.
+- New asset names and versioned stylesheet references avoid pairing a previous stylesheet with the updated homepage.
+- Original V1.3 theme, typography, heading motion, navigation, form logic, page routes, domain files and contact details are unchanged.
+- Optional regeneration source is included in design-source/. It is not loaded by the website or required for deployment.
+
+### Update your live GitHub Pages site
+
+First extract to a separate folder, use VS Code Live Server, and view the home animation, industry filtering, Our Work, mobile navigation and enquiry form. If satisfied, replace the repository's deployed contents with the contents **inside** the extracted velorienvibe folder, preserving CNAME and .nojekyll. Commit and push through your usual GitHub Pages workflow; confirm the deployment succeeds, then hard refresh the live website. This ZIP does not publish the live site automatically.
 
 ## Enquiry workflow
 
